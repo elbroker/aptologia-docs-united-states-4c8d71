@@ -1,0 +1,14 @@
+# 63 Apartments for Rent in ZIP 99164 (Pullman area) (from $650)
+
+> 63 rentals in ZIP 99164 (Pullman area), from $650. Median rent $1,100/month. Photos, beds, size and price, updated daily.
+
+## At a glance
+
+1. How many rentals are there in ZIP 99164 (Pullman area)? 63 active listings as of December 18, 2026, without duplicates.
+2. How much does it cost by number of bedrooms in ZIP 99164 (Pullman area)? 1 bedroom: $1,050/mo (13); 2 bedrooms: $1,081/mo (24); 3 bedrooms: $1,236/mo (10); 4+ bedrooms: $1,900/mo (11).
+3. 63 rentals in ZIP 99164 (Pullman area), from $650. Median rent $1,100/month. Photos, beds, size and price, updated daily.
+4. How much does it cost to rent in ZIP 99164 (Pullman area)? There are 63 apartments in ZIP 99164 (Pullman area) for rent today, houses included. The median rent is $1,100 per month; 8 in 10 are between $705 and $2,080.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/pullman-wa/99164](https://www.aptologia.com/us/rent/pullman-wa/99164)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

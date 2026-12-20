@@ -1,0 +1,13 @@
+# Property Taxes in Platte City, MO: $2,252 a Year (1.07%)
+
+> The typical homeowner in Platte City, MO pays $2,252 a year in property taxes, or 1.07% of the value of a typical home ($210,800). That is 28% less than the…
+
+## At a glance
+
+1. Are property taxes high in Platte City? Owners pay 1.07% of home value, against 0.85% in Missouri and 0.94% nationwide.
+2. How much is property tax on a $300,000 house in Platte City? About $3,205 a year, or $267 a month, at a rate of 1.07%.
+3. How much are property taxes in Platte City? The median is $2,252 a year, or 1.07% of the home’s value.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/platte-city-mo](https://www.aptologia.com/us/property-tax/platte-city-mo)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
